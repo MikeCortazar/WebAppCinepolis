@@ -1,0 +1,29 @@
+<div class ="container"><br>
+    <div class="alert alert-success" role="alert"> Captura la informacion del producto </div>  
+    
+    <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Ingrese el nombre</label>
+    <input type="text" class="form-control" name="nombre" aria-describedby="emailHelp" [(ngModel)]="producto.nombre">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Ingrese la descripcion</label>
+    <input type="text" class="form-control" name="descripcion" aria-describedby="emailHelp" [(ngModel)]="producto.descripcion">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Ingrese el precio</label>
+    <input type="number" class="form-control" name="precio" aria-describedby="emailHelp" [(ngModel)]="producto.precio">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Ingrese el stock </label>
+    <input type="number" class="form-control" name="stock" aria-describedby="emailHelp" [(ngModel)]="producto.stock">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Seleccione la caducidad</label>
+    <input type="date" class="form-control" name="caducidad" aria-describedby="emailHelp" [(ngModel)]="producto.caducidad">
+  </div>
+  
+  <button type="submit" class="btn btn-success" (click)="guardar()">Guardar</button>
+</form>
+    <br>
+</div>

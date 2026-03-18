@@ -1,0 +1,29 @@
+<div class ="container"><br>
+    <div class="alert alert-warning" role="alert"> ¿Que deseas actualizar? </div>  
+    
+    <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Ingrese el nombre</label>
+    <input type="text" class="form-control" name="nombre" aria-describedby="emailHelp" [(ngModel)]="productoEncont.nombre">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Ingrese la descripcion</label>
+    <input type="text" class="form-control" name="descripcion" aria-describedby="emailHelp" [(ngModel)]="productoEncont.descripcion">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Ingrese el precio</label>
+    <input type="number" class="form-control" name="precio" aria-describedby="emailHelp" [(ngModel)]="productoEncont.precio">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Ingrese el stock </label>
+    <input type="number" class="form-control" name="stock" aria-describedby="emailHelp" [(ngModel)]="productoEncont.stock">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Seleccione la caducidad</label>
+    <input type="date" class="form-control" name="caducidad" aria-describedby="emailHelp" [(ngModel)]="productoEncont.caducidad">
+  </div>
+  
+  <button type="submit" class="btn btn-warning" (click)="editar()">Guardar</button>
+</form>
+    <br>
+</div>

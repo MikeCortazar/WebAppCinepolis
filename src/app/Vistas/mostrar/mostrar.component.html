@@ -1,0 +1,32 @@
+
+<div class ="container"><br>
+    <div class="alert alert-primary" role="alert"> Productos del sistema </div>
+    
+    <table class="table">
+  
+    <thead>
+        <tr>
+            <th scope="col">NOMBRE</th>
+            <th scope="col">DESCRIPCION</th>
+            <th scope="col">PRECIO</th>
+            <th scope="col">STOCK</th>
+            <th scope="col">CADUCIDAD</th>
+            <th scope="col"></th>
+            <th scope="col"></th>
+        </tr>
+    </thead>
+    
+    <tbody>
+         <tr *ngFor="let p of registrosBd">
+            <td scope="row">{{p.nombre}}</td>
+            <td scope="row">{{p.descripcion}}</td>
+            <td scope="row">{{p.precio}}</td>
+            <td scope="row">{{p.stock}}</td>
+            <td scope="row">{{p.caducidad}}</td>
+            <td ><a class="btn btn-warning" (click)="enviarIdAbrirCompEditar(p)">Editar</a></td>
+            <td ><a class="btn btn-danger" (click)="eliminar(p)">Eliminar</a></td>
+            
+         </tr>
+        </tbody>
+      </table>
+</div>
